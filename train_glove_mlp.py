@@ -1,10 +1,4 @@
-#!/usr/bin/env python3
-"""Train a frozen-GloVe mean-pooling MLP on the labeled X-post split.
 
-The script uses the four project labels, supports both chronological and random
-splits from 2026-12-12-labeled-splits.csv, chooses the best epoch by validation
-macro F1, and writes a checkpoint, metrics, and held-out predictions.
-"""
 
 from __future__ import annotations
 
