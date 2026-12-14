@@ -1,0 +1,372 @@
+{
+  "model": "frozen GloVe mean pooling + MLP",
+  "labels": [
+    "candidate_party_character",
+    "policy_issue",
+    "campaign_horse_race",
+    "election_process_integrity"
+  ],
+  "data": "/Users/rishan/Downloads/2026-12-12-labeled-splits.csv",
+  "glove_path": "/Users/rishan/Downloads/classify/glove.6B.50d.small.txt",
+  "split_column": "split_time",
+  "exclude_review": false,
+  "embedding_dim": 50,
+  "loaded_embeddings": 5699,
+  "candidate_vocabulary_size": 6617,
+  "device": "cpu",
+  "hyperparameters": {
+    "hidden_dim": 128,
+    "num_hidden_layers": 3,
+    "dropout": 0.3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 50,
+    "patience": 5,
+    "seed": 2270,
+    "class_weights": {
+      "candidate_party_character": 0.4964200556278229,
+      "policy_issue": 1.209302306175232,
+      "campaign_horse_race": 1.0666667222976685,
+      "election_process_integrity": 4.5217390060424805
+    }
+  },
+  "best_epoch": 20,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3685809190456684,
+      "val_accuracy": 0.5526315789473685,
+      "val_macro_f1": 0.38316789886820013
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2592718326128447,
+      "val_accuracy": 0.5933014354066986,
+      "val_macro_f1": 0.4635360270963987
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.063394966033789,
+      "val_accuracy": 0.5406698564593302,
+      "val_macro_f1": 0.46914568888619435
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9241132919604962,
+      "val_accuracy": 0.5765550239234449,
+      "val_macro_f1": 0.45531180163460416
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8541997648202456,
+      "val_accuracy": 0.5717703349282297,
+      "val_macro_f1": 0.5042368943405343
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7474104796464627,
+      "val_accuracy": 0.5669856459330144,
+      "val_macro_f1": 0.49224174518292163
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6920827455245532,
+      "val_accuracy": 0.5669856459330144,
+      "val_macro_f1": 0.5009147440519106
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6418166343982403,
+      "val_accuracy": 0.6363636363636364,
+      "val_macro_f1": 0.5330968728480576
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6179359475007424,
+      "val_accuracy": 0.6052631578947368,
+      "val_macro_f1": 0.5365077058558251
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6201056018471718,
+      "val_accuracy": 0.5956937799043063,
+      "val_macro_f1": 0.5350675941700822
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5746805702264492,
+      "val_accuracy": 0.6004784688995215,
+      "val_macro_f1": 0.5234929452352579
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.5309121906757355,
+      "val_accuracy": 0.6196172248803827,
+      "val_macro_f1": 0.5408390082584683
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.458293270606261,
+      "val_accuracy": 0.6220095693779905,
+      "val_macro_f1": 0.5423366709079221
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.5128028175005546,
+      "val_accuracy": 0.5885167464114832,
+      "val_macro_f1": 0.5365323661638888
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.454232445703103,
+      "val_accuracy": 0.6004784688995215,
+      "val_macro_f1": 0.5410344776877093
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.4323916297692519,
+      "val_accuracy": 0.5956937799043063,
+      "val_macro_f1": 0.5258602305622739
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.4065930172801018,
+      "val_accuracy": 0.6220095693779905,
+      "val_macro_f1": 0.5460287755958776
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.4157287088724283,
+      "val_accuracy": 0.5789473684210527,
+      "val_macro_f1": 0.5266934160435108
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.4200353410381537,
+      "val_accuracy": 0.6100478468899522,
+      "val_macro_f1": 0.5323149402114465
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.40071363002061844,
+      "val_accuracy": 0.6196172248803827,
+      "val_macro_f1": 0.5650935272952721
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.36083057752022374,
+      "val_accuracy": 0.5885167464114832,
+      "val_macro_f1": 0.49109667088027
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.39631733470238173,
+      "val_accuracy": 0.5956937799043063,
+      "val_macro_f1": 0.5315784448587966
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.3408082253657855,
+      "val_accuracy": 0.6244019138755981,
+      "val_macro_f1": 0.5455117640652888
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.35500711775743043,
+      "val_accuracy": 0.5861244019138756,
+      "val_macro_f1": 0.5331339333447734
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.3263383444685202,
+      "val_accuracy": 0.5980861244019139,
+      "val_macro_f1": 0.5451490775589605
+    }
+  ],
+  "metrics": {
+    "train": {
+      "accuracy": 0.8461538461538461,
+      "macro_f1": 0.8603877334971222,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.9548192771084337,
+          "recall": 0.7565632458233891,
+          "f1": 0.8442077230359522,
+          "support": 419
+        },
+        "policy_issue": {
+          "precision": 0.717391304347826,
+          "recall": 0.9593023255813954,
+          "f1": 0.8208955223880597,
+          "support": 172
+        },
+        "campaign_horse_race": {
+          "precision": 0.8148148148148148,
+          "recall": 0.9025641025641026,
+          "f1": 0.8564476885644768,
+          "support": 195
+        },
+        "election_process_integrity": {
+          "precision": 0.8518518518518519,
+          "recall": 1.0,
+          "f1": 0.92,
+          "support": 46
+        }
+      },
+      "confusion_matrix": [
+        [
+          317,
+          58,
+          39,
+          5
+        ],
+        [
+          5,
+          165,
+          1,
+          1
+        ],
+        [
+          10,
+          7,
+          176,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          46
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.9611018947000786,
+        "oov_token_rate": 0.03889810529992144,
+        "zero_vector_posts": 0
+      }
+    },
+    "val": {
+      "accuracy": 0.6196172248803827,
+      "macro_f1": 0.5650935272952721,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.7032967032967034,
+          "recall": 0.6564102564102564,
+          "f1": 0.6790450928381963,
+          "support": 195
+        },
+        "policy_issue": {
+          "precision": 0.6440677966101694,
+          "recall": 0.6909090909090909,
+          "f1": 0.6666666666666665,
+          "support": 110
+        },
+        "campaign_horse_race": {
+          "precision": 0.46875,
+          "recall": 0.5113636363636364,
+          "f1": 0.48913043478260865,
+          "support": 88
+        },
+        "election_process_integrity": {
+          "precision": 0.45454545454545453,
+          "recall": 0.4,
+          "f1": 0.4255319148936171,
+          "support": 25
+        }
+      },
+      "confusion_matrix": [
+        [
+          128,
+          29,
+          34,
+          4
+        ],
+        [
+          19,
+          76,
+          13,
+          2
+        ],
+        [
+          29,
+          8,
+          45,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          10
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.9518587857715967,
+        "oov_token_rate": 0.04814121422840334,
+        "zero_vector_posts": 0
+      }
+    },
+    "test": {
+      "accuracy": 0.6064814814814815,
+      "macro_f1": 0.5867080413305086,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.6923076923076923,
+          "recall": 0.5934065934065934,
+          "f1": 0.6390532544378699,
+          "support": 182
+        },
+        "policy_issue": {
+          "precision": 0.5833333333333334,
+          "recall": 0.717948717948718,
+          "f1": 0.6436781609195402,
+          "support": 117
+        },
+        "campaign_horse_race": {
+          "precision": 0.5263157894736842,
+          "recall": 0.5208333333333334,
+          "f1": 0.5235602094240838,
+          "support": 96
+        },
+        "election_process_integrity": {
+          "precision": 0.5405405405405406,
+          "recall": 0.5405405405405406,
+          "f1": 0.5405405405405406,
+          "support": 37
+        }
+      },
+      "confusion_matrix": [
+        [
+          108,
+          42,
+          25,
+          7
+        ],
+        [
+          17,
+          84,
+          10,
+          6
+        ],
+        [
+          29,
+          13,
+          50,
+          4
+        ],
+        [
+          2,
+          5,
+          10,
+          20
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.9519206091196851,
+        "oov_token_rate": 0.048079390880314876,
+        "zero_vector_posts": 0
+      }
+    }
+  }
+}
